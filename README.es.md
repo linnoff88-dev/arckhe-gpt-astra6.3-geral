@@ -1,8 +1,8 @@
 # GPT-6.3 Astra · ¿Cuánto cuesta acertar?
 
-[![Astra](guia/assets/banner-es.jpg)](https://inematds.github.io/gpt-astra6.3-geral/guia/es/)
+[![Astra](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-gpt-astra6.3-geral/guia/es/)
 
-[PT](README.md) · [EN](README.en.md) · [ES](README.es.md) · [Guía](https://inematds.github.io/gpt-astra6.3-geral/guia/es/) · [Construir desde cero](PLAYBOOK.es.md) · [Abrir el kit en portugués](https://inematds.github.io/gpt-astra6.3-geral/kit/)
+[PT](README.md) · [EN](README.en.md) · [ES](README.es.md) · [Guía](https://linnoff88-dev.github.io/arckhe-gpt-astra6.3-geral/guia/es/) · [Construir desde cero](PLAYBOOK.es.md) · [Abrir el kit en portugués](https://linnoff88-dev.github.io/arckhe-gpt-astra6.3-geral/kit/)
 
 Compara el precio y la puntuación de cuatro modelos en la misma evaluación. Cambiar la tarea puede cambiar qué modelo queda primero. Aumentar el volumen multiplica el costo de todos.
 

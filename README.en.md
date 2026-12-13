@@ -1,8 +1,8 @@
 # GPT-6.3 Astra · What does accuracy cost?
 
-[![Astra](guia/assets/banner-en.jpg)](https://inematds.github.io/gpt-astra6.3-geral/guia/en/)
+[![Astra](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-gpt-astra6.3-geral/guia/en/)
 
-[PT](README.md) · [EN](README.en.md) · [ES](README.es.md) · [Guide](https://inematds.github.io/gpt-astra6.3-geral/guia/en/) · [Build from scratch](PLAYBOOK.en.md) · [Open the kit in Portuguese](https://inematds.github.io/gpt-astra6.3-geral/kit/)
+[PT](README.md) · [EN](README.en.md) · [ES](README.es.md) · [Guide](https://linnoff88-dev.github.io/arckhe-gpt-astra6.3-geral/guia/en/) · [Build from scratch](PLAYBOOK.en.md) · [Open the kit in Portuguese](https://linnoff88-dev.github.io/arckhe-gpt-astra6.3-geral/kit/)
 
 Compare the cost and score of four models on the same benchmark. Switching tasks can change which model leads. Increasing the volume multiplies the cost for every model.
 
